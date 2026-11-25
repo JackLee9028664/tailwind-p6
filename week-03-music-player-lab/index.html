@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Music Player Lab | Component Lab</title>
+    <!-- TODO: Voeg hier de Play CDN voor Tailwind CSS v4 toe. -->
+  </head>
+  <body>
+    <main>
+      <h1>Nachtradio</h1>
+      <!-- TODO: Orden de onderdelen van boven naar beneden en houd het geheel compact. -->
+      <section aria-label="Muziekspeler">
+        <!-- TODO: Zet cover en nummerinfo naast elkaar, lijn ze verticaal uit
+             en kies een passende tussenruimte. -->
+        <div>
+          <img src="assets/albumhoes.jpg" alt="Albumillustratie met een maan boven donkere heuvels" width="96" height="96">
+          <div>
+            <h2>Stadslicht</h2>
+            <p>Late Lijn</p>
+          </div>
+        </div>
+
+        <!-- TODO: Maak de voortgang leesbaar en verdeel de twee tijden over de breedte van de balk. -->
+        <div>
+          <div role="progressbar" aria-label="Afspeelvoortgang" aria-valuenow="84"
+               aria-valuemax="216" aria-valuetext="1 minuut en 24 seconden van 3 minuten en 36 seconden">
+            <div aria-hidden="true"><!-- Gevuld deel van de voortgangsbalk --></div>
+          </div>
+          <div>
+            <span>1:24</span>
+            <span>3:36</span>
+          </div>
+        </div>
+
+        <!-- TODO: Groepeer de knoppen, lijn ze uit en laat één knop de hoofdrol spelen. -->
+        <div role="group" aria-label="Afspeelknoppen">
+          <button type="button">Vorige</button>
+          <button type="button">Afspelen</button>
+          <button type="button">Volgende</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

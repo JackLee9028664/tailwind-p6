@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Form Lab | Component Lab</title>
+    <!-- TODO: Voeg hier de Play CDN voor Tailwind CSS v4 toe. -->
+  </head>
+  <body>
+    <main>
+      <h1>Inloggen bij Checkpoint</h1>
+      <!-- TODO: Geef het formulier een duidelijke leesvolgorde en een uitstraling die bij Checkpoint past. -->
+      <form>
+        <!-- TODO: Maak de labels en de tijdelijke voorbeeldtekst herkenbaar als verschillende onderdelen. -->
+        <!-- TODO: Laat in beide velden duidelijk zien waar iemand op dat moment kan typen. -->
+        <div>
+          <label for="email">E-mailadres</label>
+          <input id="email" type="email" autocomplete="username" placeholder="speler@voorbeeld.nl">
+        </div>
+
+        <div>
+          <label for="password">Wachtwoord</label>
+          <input id="password" type="password" autocomplete="current-password">
+        </div>
+
+        <!-- TODO: Geef de inlogknop zichtbare feedback voor muis en toetsenbord,
+             met een korte, rustige overgang. -->
+        <button type="button">Inloggen</button>
+
+        <!-- TODO: Laat zien dat de extra inlogoptie tijdelijk niet beschikbaar is. -->
+        <button type="button" disabled>Inloggen met gameaccount</button>
+      </form>
+    </main>
+  </body>
+</html>
