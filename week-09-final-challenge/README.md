@@ -1,4 +1,4 @@
-# Week 8 – Final Design Challenge
+# Week 9 – Final Design Challenge
 
 Ontwerp één compacte kaart met een titel, één of twee korte gegevens en één actieknop. Je kiest zelf de inhoud en de uitstraling. Je hebt ongeveer 40 minuten.
 
