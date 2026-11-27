@@ -29,13 +29,13 @@ In deze cursus voor tweedejaars Software Development (mbo 4) leer je zelfstandig
 1. Maak een eigen kopie van de repository, bijvoorbeeld met een fork. Clone je kopie of download de ZIP en pak die uit.
 2. Open de map van je lab en lees de README. Je kunt ieder lab direct starten.
 3. Zoek de Play CDN voor Tailwind CSS v4 op en voeg die toe op de plek van de TODO in de head. Open daarna `index.html` in je browser. Voor de CDN heb je internet nodig.
-4. Werk de TODO’s uit en ververs je browser na wijzigingen. Voor de eindopdracht bouw je zelf de HTML.
+4. Werk de TODOs uit en ververs je browser na wijzigingen. Voor de eindopdracht bouw je zelf de HTML.
 5. Loop de checklist door. Maak de bonus als je tijd over hebt.
 
 Schrijf semantische HTML en gebruik Tailwind-utilities voor de vormgeving. Gebruik Flexbox voor layouts. Laat CSS Grid, eigen CSS, JavaScript en extra frameworks buiten de opdrachten. Bewaar nieuwe afbeeldingen lokaal bij je lab in `assets/`.
 
-- [Officiële Tailwind-documentatie](https://tailwindcss.com/docs/styling-with-utility-classes)
-- [Officiële installatiehandleiding voor de Play CDN](https://tailwindcss.com/docs/installation/play-cdn)
+- [Officiele Tailwind-documentatie](https://tailwindcss.com/docs/styling-with-utility-classes)
+- [Officiele installatiehandleiding voor de Play CDN](https://tailwindcss.com/docs/installation/play-cdn)
 
 ## Leerdoelen aftekenen
 
