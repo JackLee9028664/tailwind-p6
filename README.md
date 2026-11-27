@@ -1,6 +1,6 @@
 # Tailwind CSS – Component Lab
 
-In deze cursus voor tweedejaars Software Development (mbo 4) leer je zelfstandig interfaces ontwerpen en bouwen met Tailwind CSS v4. Je bouwt in negen lessen van 90 minuten voort op je kennis van HTML, CSS, Flexbox en responsive design. Per les heb je ongeveer 40 minuten voor de praktijkopdracht.
+In deze cursus voor tweedejaars Software Development (mbo 4) leer je zelfstandig interfaces ontwerpen en bouwen met Tailwind CSS v4. Je bouwt in acht lessen van 90 minuten voort op je kennis van HTML, CSS, Flexbox en responsive design. Per les heb je ongeveer 40 minuten voor de praktijkopdracht.
 
 ## Leerdoelen
 
@@ -21,8 +21,7 @@ In deze cursus voor tweedejaars Software Development (mbo 4) leer je zelfstandig
 | 5 | [Navigation Lab](week-05-navigation/) | Een responsive reisheader |
 | 6 | [Form Lab](week-06-form/) | Een inlogformulier met interactiestates |
 | 7 | [Theme Lab](week-07-theme/) | Een weerwidget in light en dark mode |
-| 8 | [Final Design Challenge](week-08-09-final-challenge/#week-8--ontwerpen-en-starten) | Een eigen ontwerp en de eerste versie |
-| 9 | [Final Design Challenge](week-08-09-final-challenge/#week-9--afronden-en-aftekenen) | De geteste interface en demonstratie |
+| 8 | [Final Design Challenge](week-08-final-challenge/) | Eén compacte kaart met één actie |
 
 ## Aan de slag
 
@@ -39,4 +38,4 @@ Schrijf semantische HTML en gebruik Tailwind-utilities voor de vormgeving. Gebru
 
 ## Leerdoelen aftekenen
 
-Laat je eigen werk in de browser zien. Wijs per leerdoel aan waar je het toepast en leg uit wat je gekozen Tailwind-classes doen. Voer op verzoek zelfstandig een kleine wijziging door en laat het verschil zien. Gebruik in week 9 de checklist van de eindopdracht om je demonstratie voor te bereiden.
+Laat je eigen werk in de browser zien. Wijs per leerdoel aan waar je het toepast en leg uit wat je gekozen Tailwind-classes doen. Voer op verzoek zelfstandig een kleine wijziging door en laat het verschil zien. Gebruik in week 8 de checklist van de eindopdracht om je demonstratie voor te bereiden.
